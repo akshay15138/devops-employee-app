@@ -1,16 +1,54 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Employee Management</title>
   <style>
-    body { font-family: Arial, sans-serif; max-width: 850px; margin: 40px auto; padding: 0 18px; background: #f5f7fb; color: #172033; }
-    h1 { color: #174ea6; } .card { background: white; padding: 22px; border-radius: 12px; box-shadow: 0 2px 12px #0001; }
-    table { width: 100%; border-collapse: collapse; } th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
-    th { background: #eaf1ff; } .status { color: #137333; font-weight: bold; }
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 18px;
+      background: #f5f7fb;
+      color: #172033;
+    }
+
+    h1 {
+      color: #174ea6;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px #0001;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background: #eaf1ff;
+    }
+
+    .status {
+      color: #137333;
+      font-weight: bold;
+    }
   </style>
 </head>
+
 <body>
   <h1>Employee Management</h1>
   <div class="card">
@@ -18,11 +56,22 @@
     <p>Application status: <span class="status">Running</span></p>
     <h2>Employees</h2>
     <table>
-      <tr><th>ID</th><th>Name</th><th>Role</th><th>Department</th></tr>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Role</th>
+        <th>Department</th>
+      </tr>
       {% for employee in employees %}
-      <tr><td>{{ employee.id }}</td><td>{{ employee.name }}</td><td>{{ employee.role }}</td><td>{{ employee.department }}</td></tr>
+      <tr>
+        <td>{{ employee.id }}</td>
+        <td>{{ employee.name }}</td>
+        <td>{{ employee.role }}</td>
+        <td>{{ employee.department }}</td>
+      </tr>
       {% endfor %}
     </table>
   </div>
 </body>
+
 </html>
