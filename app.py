@@ -6,6 +6,8 @@ EMPLOYEES = [
     {"id": 1, "name": "Akshay", "role": "Junior DevOps Engineer", "department": "IT"},
     {"id": 2, "name": "Priya", "role": "Software Developer", "department": "Engineering"},
     {"id": 3, "name": "Rahul", "role": "System Administrator", "department": "IT"},
+    {"id": 4, "name": "Anjali", "role": "Data Analyst", "department": "Data Science"},
+    {"id": 5, "name": "Vikram", "role": "Project Manager", "department": "Management"},
 ]
 
 @app.route("/")
